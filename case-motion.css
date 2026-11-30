@@ -92,3 +92,19 @@
 .motion-footer p { margin: 0; font-size: .86rem; }
 .motion-play { flex-shrink: 0; }
 @media (prefers-reduced-motion: reduce) { .motion-marker { transition: none; } }
+.motion-track li { min-width: 0; }
+.case-motion figcaption strong { line-height: 1.35; }
+.case-motion figcaption span { flex-shrink: 0; }
+.records .motion-marker {
+  width: 19px;
+  height: 23px;
+  background: repeating-linear-gradient(0deg,#1d393e 0 4px,#537a81 4px 5px);
+}
+.matrix .motion-marker {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  transform: translate(-50%,-50%) rotate(45deg);
+}
+.alerts .motion-marker { width: 18px; height: 18px; border-radius: 50%; }
+.alerts[data-phase="0"], .alerts[data-phase="1"] { --marker: #f6c880; }
