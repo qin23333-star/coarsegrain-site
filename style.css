@@ -427,3 +427,16 @@ dialog .button { display: flex; }
 }
 .enterprise-case-grid h5 { margin: 0 0 .42rem; font-size: 1rem; }
 .enterprise-case-grid p { margin: 0; font-size: .94rem; }
+
+.report-library { max-width: 890px; margin-bottom: 1.5rem; }
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.report-grid li { padding: 14px; background: var(--surface); border-radius: 8px; }
+.report-grid h5 { margin: 0 0 .4rem; font-size: 1rem; }
+.report-grid p { font-size: .85rem; }
